@@ -3,7 +3,7 @@
   <img src="github-readme-light.png" alt="Flawtrail">
 </picture>
 
-## Open source pen test reporting
+## Open source pentest reporting
 
 Flawtrail is a penetration testing report tool you host yourself. It keeps the scope, the
 findings and the evidence of a test, makes the report out of them as PDF or Word, and
