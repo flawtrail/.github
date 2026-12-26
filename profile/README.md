@@ -14,4 +14,5 @@ follows each finding until somebody has tested the fix.
 - **System owners** see what concerns their systems, fix it and ask for a retest.
 - **Plugins** connect it to the tools you have, and anybody can write one.
 
-It isn't public yet. The source code opens here when it is ready.
+It is a beta. [Look at the code](https://github.com/flawtrail/flawtrail), [read the docs](https://flawtrail.com/docs) or
+[try the live demo](https://demo.flawtrail.com). Hosting it yourself is free.
