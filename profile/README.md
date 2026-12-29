@@ -16,5 +16,5 @@ follows each finding until somebody has tested the fix.
 - **Everybody else** can report a vulnerability on [a page of your own](https://github.com/flawtrail/vdp),
   encrypted in their browser. It is new: nobody outside the project has reviewed the encryption yet.
 
-It is a beta. [Look at the code](https://github.com/flawtrail/flawtrail), [read the docs](https://flawtrail.com/docs) or
+[Look at the code](https://github.com/flawtrail/flawtrail), [read the docs](https://flawtrail.com/docs) or
 [try the live demo](https://demo.flawtrail.com). Hosting it yourself is free.
