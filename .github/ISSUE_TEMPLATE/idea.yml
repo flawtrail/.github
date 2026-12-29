@@ -1,0 +1,18 @@
+name: An idea or a question
+description: Something this should be able to do, or something you can't find out
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to get done?
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today, or what did you try?
+  - type: textarea
+    id: idea
+    attributes:
+      label: What could it look like?
